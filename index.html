@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.6.9/angular.min.js"></script>
+    <script src="./Pizzicato.js"></script>
+    <script src="./NoSleep.js"></script>
+    <title>Going Forward</title>
+    <style>
+        /* Reset and common styles */
+        body {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background-color: #000; /* Dark background */
+            color: #fff; /* Light text */
+            padding: 20px;
+            font-size: 1.1em;
+        }
+
+        /* Header style */
+        .header {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        /* Button styles */
+        button {
+            font-size: 1.2rem;
+            padding: 10px 20px;
+            min-width: 200px;
+            border: solid 2px white;
+            cursor: pointer;
+            background-color: #000; /* Match dark theme */
+            color: white;
+            border-radius: 0px;
+            margin: 10px 0;
+        }
+
+        button:disabled {
+            border-color: #333;
+            color: #333;
+            background-color: black;
+            cursor: not-allowed;
+        }
+        ol{
+                  text-align: left;
+
+        }
+
+        /* Instruction and output styles */
+        p, .instruction {
+            font-size: 1rem;
+            margin: 20px 0;
+        }
+
+        .output {
+            font-size: 0.9rem;
+            color: #ccc; /* Subtle contrast for secondary info */
+            margin-top: 10px;
+        }
+
+        /* Link styles */
+        a {
+            color: #ddd; /* Lighter blue links */
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+        .wholething{
+            width: 250px;
+        }
+    </style>
+</head>
+<body>
+    <div ng-app="myApp" ng-controller="myCtrl">
+        <!-- Main Button -->
+        <div class="wholething">
+        <button ng-click="onClickMe()">{{buttonMessage}}</button>
+
+        <!-- Instructions -->
+        <p class="instruction">
+            <ol>
+                <li>Press the button</li>
+                <li>Wave your phone around</li>
+                <li>Partake in serious western art music performance</li>
+            </ol>
+        </p>
+
+        <!-- Orientation values -->
+        <p class="output">
+            Orientation: {{alphaDisplay}} and {{betaDisplay}} and {{gammaDisplay}}
+        </p>
+
+        <!-- Footer -->
+        <div class="output">by <a href="http://www.brianellissound.com" target="_blank">brian ellis</a>
+            <br>
+            <br>quote from Nikki Giovanni on Krista Tippett's podcast, <a href="https://onbeing.org/" target="_blank">"On Being"</a></div>
+    </div>
+</div>
+    <script src="./home.js"></script>
+</body>
+</html>
